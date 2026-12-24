@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Precio BTC/USDT en Tiempo Real</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1><span class="bitcoin-icon">₿</span> Precio BTC/USDT</h1>
+      </header>
+      <main class="Cotizacion">
+        <div class="status-line" role="status">
+          <span class="status-label">Estado:</span>
+          <span id="connection-status" class="status-value connecting"
+            >Conectando...
+          </span>
+        </div>
+        <p id="bitcoin-price" class="price">Cargando precio...</p>
+        <p id="error-message" class="error-message" aria-live="polite"></p>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+
