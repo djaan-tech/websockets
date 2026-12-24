@@ -1,6 +1,6 @@
 # Websockets · BTC/USDT en directo
 
-**[Abrir la demo en Vercel ↗](https://djaan-websockets.vercel.app/)**
+**[→ WebSockets](https://djaan-websockets.vercel.app/)**
 
 **HTML · CSS · JavaScript · WebSocket · JSON**
 

@@ -10,6 +10,16 @@ body {
   min-height: 100vh;
 }
 
+.brand {
+  position: absolute;
+  top: 24px;
+  left: 5vw;
+  width: clamp(112px, 11vw, 142px);
+  height: auto;
+}
+
+body { box-sizing: border-box; padding: 84px 5vw; }
+
 .container {
   max-width: 500px; /* Reducido para que quede más compacto sin el gráfico */
   width: 100%;
