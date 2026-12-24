@@ -1,5 +1,7 @@
 # Websockets · BTC/USDT en directo
 
+**[Abrir la demo en Vercel ↗](https://djaan-websockets.vercel.app/)**
+
 **HTML · CSS · JavaScript · WebSocket · JSON**
 
 Práctica de integración con una API de datos en tiempo real. Muestra el último precio de BTC expresado en USDT y el estado de la conexión.
@@ -16,15 +18,9 @@ El navegador abre una conexión segura con el canal público [BTC/USDT de Binanc
 
 La vista distingue la apertura de la conexión, las variaciones del precio y la desconexión. Un mensaje inválido deja intacto el último valor válido. Al cerrarse el canal se retira la cotización para evitar presentarla como actual. Recarga la página para volver a conectar.
 
-## Instalación y pruebas
+## Conexión y pruebas
 
-Desde la raíz del proyecto, con Python 3 instalado, ejecuta:
-
-```sh
-python -m http.server 8000 --bind 127.0.0.1
-```
-
-Abre [la aplicación local](http://127.0.0.1:8000/). El canal requiere acceso a Binance por el puerto 9443 y puede no estar disponible en algunas redes o regiones. No se necesitan credenciales ni un proceso de compilación.
+La demo se abre directamente en el navegador. El canal requiere acceso a Binance por el puerto 9443 y puede no estar disponible en algunas redes o regiones. No se necesitan credenciales.
 
 Con Node.js 22 o superior, ejecuta `node --test` para probar mensajes y estados de conexión sin depender de la red.
 
